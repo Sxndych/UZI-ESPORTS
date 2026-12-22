@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournaments | UZI ESPORTS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="demo-banner">All tournaments are <strong>100% Free</strong>. Listings below are <strong>DEMO DATA</strong>.</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-logo"><span class="logo-mark">U</span><span>UZI <span class="accent">ESPORTS</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="tournaments.html" class="nav-link active">Tournaments</a></li>
+          <li><a href="registration.html" class="nav-link">Registration</a></li>
+          <li><a href="leaderboard.html" class="nav-link">Leaderboard</a></li>
+          <li><a href="results.html" class="nav-link">Match Results</a></li>
+          <li><a href="teams.html" class="nav-link">Teams</a></li>
+          <li><a href="news.html" class="nav-link">Gaming News</a></li>
+          <li><a href="rules.html" class="nav-link">Tournament Rules</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><p class="section-eyebrow">Schedule</p><h1>Tournaments</h1><p>Search and filter free community tournaments.</p></div></section>
+    <section class="section"><div class="container">
+      <div class="filter-bar">
+        <input type="search" id="tournament-search" class="filter-input" placeholder="Search tournament or game...">
+        <select id="tournament-game-filter" class="filter-select"><option value="All">All Games</option><option value="Free Fire MAX">Free Fire MAX</option><option value="BGMI">BGMI</option><option value="Valorant">Valorant</option><option value="Minecraft">Minecraft</option><option value="Call of Duty Mobile">Call of Duty Mobile</option><option value="Other games">Other games</option></select>
+        <select id="tournament-status-filter" class="filter-select"><option value="All">All Statuses</option><option value="Open">Open</option><option value="Upcoming">Upcoming</option><option value="Completed">Completed</option></select>
+      </div>
+      <div id="tournaments-grid" class="grid-3"></div>
+    </div></section>
+  </main>
+  <div id="details-modal" class="modal-overlay" role="dialog" aria-modal="true"><div class="modal-box"><button type="button" class="modal-close" aria-label="Close">&times;</button><h2 id="modal-title" style="margin-bottom:0.75rem;"></h2><p id="modal-desc" style="color:var(--text-muted);margin-bottom:1rem;"></p><div style="margin-bottom:1.25rem;"><div><strong>Game:</strong> <span id="modal-game"></span></div><div><strong>Date:</strong> <span id="modal-date"></span></div><div><strong>Format:</strong> <span id="modal-format"></span></div><div><strong>Slots:</strong> <span id="modal-slots"></span></div></div><a href="registration.html" class="btn btn-primary">Register Free</a></div></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© 2026 UZI ESPORTS — 100% Free Community Gaming. No betting or gambling.</span>
+        <a href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
